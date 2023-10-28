@@ -26,6 +26,7 @@ Configuración config.json:
     "port": 3306
   }
 }`
+
 2. Crear docker-compose.yml
 
 `nano docker-compose.yml`
@@ -59,4 +60,5 @@ services:
       - /srv/dev-disk-by-label-Files/Config/NGINXDB:/var/lib/mysql
     expose:
       - "3306"`
+
 (Ajustar parámetros a lo deseado, user,pass,volumen...)
