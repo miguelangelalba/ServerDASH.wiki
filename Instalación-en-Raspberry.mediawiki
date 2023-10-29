@@ -64,4 +64,7 @@ services:
 
 '(Ajustar parámetros a lo deseado, user,pass,volumen...)'
 
+<pre> docker-compose up -d </pre>
+
+
 
